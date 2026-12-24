@@ -1,7 +1,7 @@
 baseURL = "https://rpalstra.github.io/"
 locale = "en-us"
 title = "Riemer Palstra"
-theme = "kana-hugo-theme"
+theme = "typo"
 copyright = "&copy; 2000 - 2027 Riemer Palstra"
 
 [params]
