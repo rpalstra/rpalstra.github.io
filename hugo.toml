@@ -64,6 +64,10 @@ copyright = "&copy; 2000 - 2027 Riemer Palstra"
 
 [imaging]
 
-  quality = 85
-  hint = 'picture'
+  jpeg.quality = 85
+  webp.quality = 85
+  avif.quality = 85
+  jpeg.hint = 'picture'
+  webp.hint = 'picture'
+  avif.hint = 'picture'
   resampleFilter = 'Lanczos'
