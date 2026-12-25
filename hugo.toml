@@ -71,3 +71,6 @@ copyright = "&copy; 2000 - 2027 Riemer Palstra"
   webp.hint = 'picture'
   avif.hint = 'picture'
   resampleFilter = 'Lanczos'
+
+[minify]
+  minifier = 'myminify'
